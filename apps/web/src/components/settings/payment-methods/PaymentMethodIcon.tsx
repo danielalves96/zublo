@@ -39,6 +39,8 @@ const PAYMENT_ICON_MAP: Record<string, string> = {
   "bitcoin cash": "BitcoinCash.png",
   ethereum: "Etherium.png",
   litecoin: "Lightcoin.png",
+  nano: "Nano.png",
+  xno: "Nano.png",
   yandex: "Yandex.png",
   elo: "elo.png",
   qiwi: "qiwi.png",

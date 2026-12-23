@@ -20,6 +20,7 @@ const PAYMENT_ICON_MAP: Record<string, string> = {
   "payoneer": "Payoneer.png", "interac": "Interac.png",
   "bitcoin": "Bitcoin.png", "bitcoin cash": "BitcoinCash.png",
   "ethereum": "Etherium.png", "litecoin": "Lightcoin.png",
+  "nano": "Nano.png", "xno": "Nano.png",
   "direct debit": "directdebit.png", "directdebit": "directdebit.png",
   "shop pay": "shoppay.png", "shoppay": "shoppay.png",
   "facebook pay": "facebookpay.png",
