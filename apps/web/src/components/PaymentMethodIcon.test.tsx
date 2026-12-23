@@ -19,6 +19,11 @@ describe("getPaymentIconSrc", () => {
     expect(result).toBe("/assets/payments/PayPal.png");
   });
 
+  it("maps Nano and its XNO ticker to the Nano icon", () => {
+    expect(getPaymentIconSrc({ id: "1", name: "Nano", user: "u1" })).toBe("/assets/payments/Nano.png");
+    expect(getPaymentIconSrc({ id: "1", name: "XNO", user: "u1" })).toBe("/assets/payments/Nano.png");
+  });
+
   it("returns null for unknown method name", () => {
     const result = getPaymentIconSrc({ id: "1", name: "Unknown Card", user: "u1" });
     expect(result).toBeNull();
