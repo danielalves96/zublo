@@ -1376,7 +1376,7 @@ describe("SubscriptionFormModal", () => {
     );
 
     expect(fetchMock).toHaveBeenCalledWith(
-      expect.stringContaining("logo.clearbit.com/xyzfoo.com"),
+      expect.stringContaining("img.loadlogo.com/xyzfoo.com"),
       expect.anything(),
     );
 
