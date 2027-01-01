@@ -204,7 +204,7 @@ export function useLogoSearch() {
       };
 
       const domainSources = [
-        (d: string) => `https://logo.clearbit.com/${encodeURIComponent(d)}`,
+        (d: string) => `https://img.loadlogo.com/${encodeURIComponent(d)}`,
         (d: string) =>
           `https://cdn.brandfetch.io/${encodeURIComponent(d)}/w/512/h/512`,
         (d: string) =>
